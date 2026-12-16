@@ -1,0 +1,106 @@
+{
+  "settings": {
+    "train": 640,
+    "validation": 128,
+    "batch": 32,
+    "epochs": 12,
+    "minutes": 10,
+    "seed": 606
+  },
+  "size": 96,
+  "classes": [
+    "background",
+    "red",
+    "green",
+    "blue"
+  ],
+  "parameters": 22100,
+  "device": "cuda",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.9151147291067113,
+      "validation_loss": 0.6002423116184256,
+      "foreground_recall": 0.0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.4105323417854865,
+      "validation_loss": 0.2606426377755898,
+      "foreground_recall": 0.7370514929625926
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1964199759454394,
+      "validation_loss": 0.10273745414493554,
+      "foreground_recall": 0.9600012902809587
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.09214909221925241,
+      "validation_loss": 0.06543900790336911,
+      "foreground_recall": 0.9646570540735245
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.07119057050237462,
+      "validation_loss": 0.06026441295009266,
+      "foreground_recall": 0.9648183391933594
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.06552808714158494,
+      "validation_loss": 0.060965902983261266,
+      "foreground_recall": 0.9528832403255809
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.06189779561918227,
+      "validation_loss": 0.052277969261613495,
+      "foreground_recall": 0.9902368740793308
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.055344440376222326,
+      "validation_loss": 0.044594448714632064,
+      "foreground_recall": 0.9796995795834543
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.046546512738382395,
+      "validation_loss": 0.04292735016897085,
+      "foreground_recall": 0.9970538584776835
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.03715662783368004,
+      "validation_loss": 0.029929399982731395,
+      "foreground_recall": 0.9721514359751836
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.02766957886295669,
+      "validation_loss": 0.02452489627410602,
+      "foreground_recall": 0.9791189531520489
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.023924230816994914,
+      "validation_loss": 0.02202055586480775,
+      "foreground_recall": 0.9787211165231229
+    }
+  ],
+  "torch": "2.14.1+cu130",
+  "optimizer": "Adam",
+  "lr": 0.003,
+  "weights": [
+    1.0,
+    4.0,
+    4.0,
+    4.0
+  ],
+  "gpu": "NVIDIA RTX A4500",
+  "seconds": 3.693,
+  "peak_bytes": 220775424,
+  "best_epoch": 12
+}
